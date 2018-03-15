@@ -5,7 +5,7 @@
 **2- Getting your API key**:
 1- Join the Hypixel network
 2- Type in-game */api new* and it will generate an api key for you, click on that blue text and it will put it in your chat box, copy it
-**3- Setting your API key**:
+3- Setting your API key:
 Type */nameformatter key <YOUR API KEY>* (alias nf) and it should set your API key
 
 ### Step #2: Changing the format
