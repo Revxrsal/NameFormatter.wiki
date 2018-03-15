@@ -1,8 +1,8 @@
 ### Step #1 - Your API key
 
-# **1- API Key**: An API key is used when you want to use the Hypixel API, aka when you need to grab data which is related to Hypixel, thus this mod needs an API key to function on, so it can know who's an Impurity member and who isn't.
+**1- API Key**: An API key is used when you want to use the Hypixel API, aka when you need to grab data which is related to Hypixel, thus this mod needs an API key to function on, so it can know who's an Impurity member and who isn't.
 
-# **2- Getting your API key**:
+**2- Getting your API key**:
 
 1- Join the Hypixel network
 
